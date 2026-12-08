@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+
+</head>
+<body>
+    function createAccount() {
+  let balance = 1000; // Not directly exposed
+
+  return {
+    deposit(amount) {
+      if (amount > 0) {
+        balance += amount;
+      }
+    },
+    getBalance() {
+      return balance;
+    }
+  };
+}
+
+const account = createAccount();
+account.deposit(500);
+console.log(account.getBalance()); // 1500
+// account.balance is undefined
+
+
+</body>

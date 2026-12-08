@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        function createCounter(){
+
+            function increment(){
+                count++;
+                console.log(count);
+            }
+            return increment;
+        }
+
+        const increase = createCounter();
+
+        increase();
+        increase();
+        increase();
+    </body>
+</html>

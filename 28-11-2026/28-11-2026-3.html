@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>Responsive Web Design</title>
     <!-- Required for proper mobile responsiveness -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,7 +22,6 @@
             box-sizing: border-box;
             background-color: white;
         }
-        /* Responsive Heading */
         h1 {
             font-size: clamp(24px, 4vw, 42px);
             text-align: center;
@@ -36,7 +36,8 @@
         nav a {
             color: white;
             text-decoration: none;
-            margin: 10px;
+            display: inline-block;
+            margin: 5px 10px;
         }
         /* Mobile-First Layout */
         .content {
@@ -57,7 +58,9 @@
             margin: 20px auto;
             font-size: 1.2rem;
             box-sizing: border-box;
-text-indent        /* Fluid Sizing */
+            text-indent: 20px; /* Fixed: added value and semicolon */
+        }
+        /* Fluid Sizing */
         .fluid-box {
             width: min(90%, 800px);
             padding: max(10px, 2vw);
@@ -65,19 +68,25 @@ text-indent        /* Fluid Sizing */
             background-color: lightpink;
             box-sizing: border-box;
         }
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            background-color: navy;
+            color: white;
+        }
         /* Tablet: 600px and above */
         @media (min-width: 600px) {
             .content {
                 grid-template-columns: 1fr 1fr;
             }
-
             nav a {
-                margin: 20px;
+                margin: 5px 20px;
             }
         }
         /* Desktop: 900px and above */
         @media (min-width: 900px) {
-
             .content {
                 grid-template-columns: 1fr 1fr 1fr;
             }
